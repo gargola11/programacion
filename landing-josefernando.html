@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BODYRHYTHM</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0B1120;
+      color: #F1F5F9;
+      min-height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: #111827;
+      padding: 20px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #22C55E;
+    }
+
+    header h1 {
+      font-size: 22px;
+      color: #22C55E;
+    }
+
+    header span {
+      font-size: 13px;
+      color: #94A3B8;
+    }
+
+    /* ── HERO ── */
+    .hero {
+      text-align: center;
+      padding: 80px 40px;
+    }
+
+    .hero h2 {
+      font-size: 36px;
+      margin-bottom: 16px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #94A3B8;
+      max-width: 600px;
+      margin: 0 auto 32px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background: #22C55E;
+      color: #0B1120;
+      padding: 12px 28px;
+      border-radius: 8px;
+      font-size: 15px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #16A34A;
+    }
+
+    /* ── CARDS ── */
+    .cards {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      padding: 0 40px 60px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: #111827;
+      border-radius: 10px;
+      padding: 24px;
+      width: 240px;
+      border: 1px solid #1F2937;
+    }
+
+    .card h3 {
+      font-size: 15px;
+      color: #22C55E;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 13px;
+      color: #94A3B8;
+      line-height: 1.5;
+    }
+
+    /* ── EQUIPO ── */
+    .equipo {
+      background: #111827;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .equipo h2 {
+      font-size: 20px;
+      margin-bottom: 20px;
+    }
+
+    .miembros {
+      display: flex;
+      gap: 16px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .miembro {
+      background: #0B1120;
+      border-radius: 8px;
+      padding: 14px 20px;
+      font-size: 13px;
+      color: #94A3B8;
+      border: 1px solid #1F2937;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 12px;
+      color: #475569;
+      border-top: 1px solid #1F2937;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>BODYRHYTHM</h1>
+    <span>SENA CTM Itagüí · 2026</span>
+  </header>
+
+  <!-- HERO -->
+  <div class="hero">
+    <h2>Transforma tu cuerpo y tu vida</h2>
+    <p>
+      BODYRHYTHM es una plataforma que te ayuda a mejorar tu condición física
+      con planes de entrenamiento personalizados, planes alimenticios y seguimiento de progreso.
+    </p>
+    <a href="#" class="btn">Comenzar</a>
+  </div>
+
+  <!-- CARDS -->
+  <div class="cards">
+
+    <div class="card">
+      <h3>Entrenamiento</h3>
+      <p>Rutinas personalizadas según tu nivel y objetivo físico.</p>
+    </div>
+
+    <div class="card">
+      <h3>Alimentación</h3>
+      <p>Planes nutricionales adaptados para mejorar tu rendimiento.</p>
+    </div>
+
+    <div class="card">
+      <h3>Progreso</h3>
+      <p>Seguimiento de tus avances y evolución física en el tiempo.</p>
+    </div>
+
+  </div>
+
+  <!-- EQUIPO -->
+  <div class="equipo">
+    <h2>Nuestro Equipo</h2>
+
+    <div class="miembros">
+      <div class="miembro">José Fernando</div>
+      <div class="miembro">Juan David Gil</div>
+      <div class="miembro">Kevin Ramírez</div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    BODYRHYTHM · Proyecto SENA CTM Itagüí · 2026
+  </footer>
+
+</body>
+</html>
